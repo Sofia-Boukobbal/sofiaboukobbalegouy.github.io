@@ -60,7 +60,7 @@ h2 { font-size: 1.2rem; }
   border-radius: 0;
 }
 .dropdown-header {
-  color: var(--jaune);
+  color: var(--rouge);
 }
 .dropdown-item a {
   color: var(--blanc);
@@ -72,6 +72,11 @@ h2 { font-size: 1.2rem; }
 }
 .dropdown-item:hover a {
   color: var(--jaune);
+}
+
+.btn-secondary:hover::before {
+  content: "♥ ";
+  color: var(--rouge);
 }
 
 /* ===== Boîtes de dialogue ===== */
@@ -119,40 +124,4 @@ img.contact-icon[src*="gitHub"] { filter: invert(1); }
 #parcours .date { width: 22%; }
 #parcours .details { width: 78%; }
 
-.papyrus-contact {
-  display: flex;
-  align-items: center; /* Centre la bulle à hauteur du visage */
-  margin: 15px 0;
-  font-family: "Courier New", Courier, monospace;
-}
 
-.papyrus-corps {
-  height: 115px; /* Taille compacte pour tenir dans votre zone noire */
-  width: auto;
-  image-rendering: pixelated; /* Garde le rendu pixel art net */
-  margin-right: 16px;
-}
-
-.papyrus-bulle {
-  position: relative;
-  background-color: #ffffff;
-  color: #000000;
-  padding: 12px 16px;
-  border-radius: 12px;
-  font-size: 13px;
-  font-weight: bold;
-  line-height: 1.35;
-  text-transform: uppercase;
-  margin-top: -25px; /* Remonte la bulle au niveau de sa tête, comme sur l'image */
-}
-
-/* Pointe de la bulle vers la gauche */
-.papyrus-bulle::before {
-  content: "";
-  position: absolute;
-  left: -12px;
-  top: 32%;
-  border-top: 5px solid transparent;
-  border-bottom: 5px solid transparent;
-  border-right: 12px solid #ffffff;
-}
