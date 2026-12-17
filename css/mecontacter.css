@@ -54,3 +54,5 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this t
   border-bottom: 5px solid transparent;
   border-right: 12px solid #ffffff;
 }
+.ligne-contact { display: flex; align-items: center; flex-wrap: wrap; gap: 30px; }
+.ligne-contact .papyrus-contact { margin: 0; }

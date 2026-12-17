@@ -108,20 +108,17 @@ h2 { font-size: 1.2rem; }
   color: var(--rouge);
 }
 
-/* ===== Page CV ===== */
-.rubrique h2 { color: var(--jaune); font-size: 1.1rem; }
-#cv-intro span { color: var(--rouge); }
-.rubrique p, .experience .details { font-size: 1em; }
-#parcours::before { background: var(--blanc); }
-#parcours .date { width: 22%; }
-#parcours .details { width: 78%; background: var(--noir); border: 4px solid var(--blanc); padding: 10px; }
-#parcours .details::after { display: none; }
-#parcours .details h2 { font-size: 0.9rem; }
-.passion { background: var(--noir); border: 3px solid var(--blanc); border-radius: 0; color: var(--blanc); }
-.passion .fa-heart { color: var(--rouge); }
-img.contact-icon[src*="gitHub"] { filter: invert(1); }
-
-#parcours .date { width: 22%; }
-#parcours .details { width: 78%; }
 
 
+
+/* Cœur devant le lien survolé */
+.dropdown-item:hover a::before {
+  content: "♥ ";
+  color: var(--rouge);
+}
+
+/* Les titres de section restent rouges */
+.dropdown-menu .dropdown-header,
+.dropdown-menu .dropdown-header:hover {
+  color: var(--rouge);
+}

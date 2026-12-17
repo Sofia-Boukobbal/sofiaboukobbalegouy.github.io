@@ -137,3 +137,51 @@ body { padding-top: 50px; }
 .passion{ color: #E3D200; display: inline-block; margin-right: 5px;
           margin-bottom: 5px; padding: 5px 5px 5px 5px; background: #1F1E1E;
           position: relative; font-size: 1.2em; border-radius: 10px; }
+/* ===== Page CV ===== */
+.rubrique h2 { color: var(--jaune); font-size: 1.1rem; }
+#cv-intro span { color: var(--rouge); }
+.rubrique p, .experience .details { font-size: 1em; }
+#parcours::before { background: var(--blanc); }
+#parcours .date { width: 22%; }
+#parcours .details { width: 78%; background: var(--noir); border: 4px solid var(--blanc); padding: 10px; }
+#parcours .details::after { display: none; }
+#parcours .details h2 { font-size: 0.9rem; }
+.passion { background: var(--noir); border: 3px solid var(--blanc); border-radius: 0; color: var(--blanc); }
+.passion .fa-heart { color: var(--rouge); }
+img.contact-icon[src*="gitHub"] { filter: invert(1); }
+
+#parcours .date { width: 22%; }
+#parcours .details { width: 78%; }
+
+/* ===== Page CV : passions ===== */
+.passion { position: relative; margin-top: 30px; }
+
+.chientoby {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translate(-50%, calc(44% - 3px));
+  width: 110px;
+  mix-blend-mode: screen;      /* rend le fond noir invisible */
+}
+
+/* Cœurs plus petits */
+.passion .fa-heart { font-size: 0.7em; }
+
+/* Les couleurs des six âmes */
+.passion:nth-of-type(1) .fa-heart { color: #00ffff; }
+.passion:nth-of-type(2) .fa-heart { color: #ff9900; }
+.passion:nth-of-type(3) .fa-heart { color: #2f5bff; }
+.passion:nth-of-type(4) .fa-heart { color: #d535d9; }
+.passion:nth-of-type(5) .fa-heart { color: #00c000; }
+.passion:nth-of-type(6) .fa-heart { color: #ffff00; }
+
+
+.chientobyos {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translate(-50%, calc(20% - 3px));
+  width: 60px;
+  mix-blend-mode: screen;      /* rend le fond noir invisible */
+}
